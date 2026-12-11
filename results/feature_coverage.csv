@@ -1,0 +1,7 @@
+Dataset,Samples,Average Active Features,Zero-feature Rows,Zero-feature Rate (%)
+Cyberbullying Training,2520,317.01785714285717,0,0.0
+Cyberbullying Validation,630,317.1460317460317,0,0.0
+YouTube Full Test,43945,55.12567982705655,4813,10.952326772101491
+YouTube Short Comments,17912,13.68306163465833,1597,8.91581062974542
+YouTube Long Comments,22888,95.1331265291856,71,0.3102062216008389
+YouTube Zero-word Comments,3145,0.0,3145,100.0
