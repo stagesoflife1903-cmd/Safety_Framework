@@ -1,0 +1,3 @@
+Epoch,Training Loss,Validation Loss,Validation Accuracy,Validation F1,Validation Macro F1
+1,0.09120579584777015,0.0002670104512833946,1.0,1.0,1.0
+2,0.0003280205738967255,0.0001590446342200425,1.0,1.0,1.0

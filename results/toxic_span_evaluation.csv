@@ -1,0 +1,3 @@
+Threshold,Character Precision,Character Recall,Character F1,Toxic-only Macro F1,Non-toxic Highlight Rate,TP Characters,FP Characters,FN Characters,Method
+0.0,0.6522014917211663,1.0,0.7894938904113216,0.7938391086742499,0.0,29818,15901,0,Whole-comment Baseline
+0.0,0.6675619057850352,0.8335904487222483,0.7413947384119788,0.7397814891867561,0.0,24856,12378,4962,Token Occlusion
